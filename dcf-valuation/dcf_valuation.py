@@ -1,9 +1,12 @@
 """
 DCF Valuation Model — ExampleCo (illustrative data only)
 ----------------------------------------------------------
-A bare-minimum, transparent discounted cash flow model.
+A transparent discounted cash flow model: project free cash flow,
+discount it at the WACC, add a Gordon-growth terminal value, and
+arrive at an implied share price, with a WACC x terminal-growth
+sensitivity table.
 
-What it does:
+Method (see "What I did" in README.md for the step-by-step):
   1. Projects free cash flow (FCF) for 5 years from revenue, growth,
      operating margin, tax, capex and working-capital assumptions.
   2. Discounts FCF at the WACC.
@@ -11,6 +14,21 @@ What it does:
   4. Enterprise Value = PV of FCF + PV of terminal value.
   5. Equity Value = EV - net debt; implied share price = equity / shares.
   6. Prints a sensitivity table: WACC vs terminal growth rate.
+
+Key assumptions (all illustrative — see dcf_inputs.csv):
+  * Revenue (Year 0) $100m, growing 8% a year; EBIT margin 20%;
+    tax rate 25% (so NOPAT = EBIT x 75%).
+  * Capex 5% of revenue; change in working capital 2% of revenue.
+  * WACC 10% — the discount rate applied to every forecast cash
+    flow and to the terminal value. A higher WACC means a lower
+    valuation, because future cash is worth less today.
+  * Terminal growth (Gordon growth) 3% — the assumed perpetual
+    growth of FCF after year 5. It must stay below the WACC, or
+    the Gordon formula (FCF x (1+g) / (WACC - g)) breaks down.
+  * Net debt $20m; 10m shares outstanding.
+  * Forecast FCF is deliberately simple: revenue grows at a flat
+    rate and margins are constant, so the model shows the DCF
+    mechanics rather than a forecast of any real business.
 
 Inputs live in dcf_inputs.csv (edit them to re-run the model).
 Outputs are printed to the console and saved to dcf_output.xlsx
@@ -68,7 +86,9 @@ def value_company(fcf_df, a):
     fcf = fcf_df["Free Cash Flow"].tolist()
 
     pv_fcf = sum(cf / (1 + wacc) ** (i + 1) for i, cf in enumerate(fcf))
-    # Gordon growth on the final forecast-year FCF
+    # Gordon growth on the final forecast-year FCF. Terminal value is
+    # usually the largest single piece of a DCF — here it is ~74% of
+    # enterprise value — which is why the sensitivity table matters.
     terminal_value = fcf[-1] * (1 + g) / (wacc - g)
     pv_terminal = terminal_value / (1 + wacc) ** len(fcf)
 
@@ -89,7 +109,12 @@ def value_company(fcf_df, a):
 
 
 def sensitivity(fcf_df, a):
-    """Implied share price for WACC x terminal-growth combinations."""
+    """Implied share price for WACC x terminal-growth combinations.
+
+    The grid is +/-1pp around the base case (WACC 9/10/11%,
+    growth 2/3/4%) — enough to show how sensitive the answer is
+    to the two assumptions the model can least pin down.
+    """
     waccs = [a["wacc"] - 0.01, a["wacc"], a["wacc"] + 0.01]
     growths = [a["terminal_growth"] - 0.01, a["terminal_growth"], a["terminal_growth"] + 0.01]
     table = {}
