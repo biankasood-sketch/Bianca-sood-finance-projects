@@ -1,0 +1,61 @@
+date,region,product,salesperson,units,revenue
+2026-01-02,South,Keyboard,Rohan Gupta,4,268
+2026-01-02,South,Laptop Stand,Priya Sharma,4,240
+2026-01-04,North,Laptop Stand,Rohan Gupta,24,1296
+2026-01-05,South,Keyboard,Rohan Gupta,5,205
+2026-01-12,North,Keyboard,Ananya Iyer,21,1071
+2026-01-13,West,Keyboard,Ananya Iyer,16,848
+2026-01-19,North,Laptop Stand,Aarav Mehta,25,1625
+2026-01-20,West,Laptop Stand,Aarav Mehta,23,1380
+2026-01-21,North,Monitor,Rohan Gupta,10,1610
+2026-01-26,North,Keyboard,Meera Nair,14,728
+2026-02-01,North,Laptop Stand,Meera Nair,24,2040
+2026-02-03,South,Keyboard,Kabir Singh,2,140
+2026-02-07,South,Wireless Mouse,Priya Sharma,19,646
+2026-02-09,West,Monitor,Kabir Singh,9,1521
+2026-02-21,West,Keyboard,Kabir Singh,7,441
+2026-02-24,North,Laptop Stand,Kabir Singh,23,1817
+2026-03-04,West,Keyboard,Aarav Mehta,15,675
+2026-03-05,North,Wireless Mouse,Priya Sharma,12,276
+2026-03-08,North,Laptop Stand,Aarav Mehta,9,729
+2026-03-10,East,Wireless Mouse,Kabir Singh,16,592
+2026-03-13,East,Wireless Mouse,Priya Sharma,23,920
+2026-03-15,East,Keyboard,Meera Nair,7,406
+2026-03-18,East,Laptop Stand,Ananya Iyer,23,1196
+2026-03-20,South,Wireless Mouse,Ananya Iyer,24,720
+2026-03-25,North,Laptop Stand,Aarav Mehta,2,148
+2026-03-27,South,Wireless Mouse,Kabir Singh,6,186
+2026-04-02,South,Laptop Stand,Kabir Singh,4,232
+2026-04-03,South,Laptop Stand,Ananya Iyer,5,270
+2026-04-05,East,Keyboard,Ananya Iyer,6,300
+2026-04-12,North,Monitor,Ananya Iyer,15,4035
+2026-04-16,South,Wireless Mouse,Priya Sharma,14,294
+2026-04-18,East,Laptop Stand,Ananya Iyer,14,700
+2026-04-18,West,Wireless Mouse,Meera Nair,10,360
+2026-04-19,West,Keyboard,Rohan Gupta,2,90
+2026-04-20,West,Laptop Stand,Kabir Singh,14,966
+2026-04-26,North,Monitor,Ananya Iyer,8,1392
+2026-05-01,West,Wireless Mouse,Meera Nair,24,960
+2026-05-01,North,Keyboard,Rohan Gupta,17,612
+2026-05-07,North,Keyboard,Meera Nair,6,342
+2026-05-08,West,Laptop Stand,Ananya Iyer,21,1050
+2026-05-14,South,Monitor,Kabir Singh,13,2678
+2026-05-16,North,Wireless Mouse,Meera Nair,3,108
+2026-05-18,North,Wireless Mouse,Rohan Gupta,15,360
+2026-05-19,East,Keyboard,Meera Nair,10,480
+2026-05-23,West,Keyboard,Ananya Iyer,8,528
+2026-05-25,West,Wireless Mouse,Ananya Iyer,24,696
+2026-05-28,North,Keyboard,Aarav Mehta,20,940
+2026-06-04,South,Laptop Stand,Meera Nair,25,1550
+2026-06-08,North,Keyboard,Priya Sharma,4,196
+2026-06-08,East,Wireless Mouse,Ananya Iyer,16,512
+2026-06-09,South,Laptop Stand,Kabir Singh,21,1785
+2026-06-12,North,Monitor,Meera Nair,18,4770
+2026-06-16,South,Laptop Stand,Ananya Iyer,19,1007
+2026-06-16,West,Wireless Mouse,Meera Nair,19,456
+2026-06-17,East,Laptop Stand,Ananya Iyer,23,1840
+2026-06-18,North,Wireless Mouse,Meera Nair,23,690
+2026-06-21,East,Laptop Stand,Aarav Mehta,3,210
+2026-06-24,North,Keyboard,Ananya Iyer,18,828
+2026-06-26,East,Monitor,Meera Nair,6,1188
+2026-06-28,East,Keyboard,Aarav Mehta,18,1188
